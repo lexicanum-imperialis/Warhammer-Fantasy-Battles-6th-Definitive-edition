@@ -7219,7 +7219,7 @@
         <cost name=" Dispel Dice" typeId="6001-b2bf-4529-c07d" value="0"/>
       </costs>
     </selectionEntry>
-    <selectionEntry id="4112-026b-500a-b6fd" name="Stone Trolls" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="4112-026b-500a-b6fd" name="Stone Trolls" hidden="true" collective="false" import="true" type="unit">
       <modifiers>
         <modifier type="set" field="hidden" value="true">
           <conditionGroups>
@@ -7282,6 +7282,7 @@
         <cost name=" Casting Dice" typeId="fcec-2340-6368-a2ba" value="0"/>
         <cost name=" Dispel Dice" typeId="6001-b2bf-4529-c07d" value="0"/>
       </costs>
+      <comment>Are these duplicated? the vanilla are Rare, not Special!</comment>
     </selectionEntry>
     <selectionEntry id="cedf-b7e5-a05d-8685" name="Goblin Spider Riders" hidden="true" collective="false" import="true" type="unit">
       <modifiers>
@@ -8104,23 +8105,23 @@
             <cost name=" Casting Dice" typeId="fcec-2340-6368-a2ba" value="0"/>
             <cost name=" Dispel Dice" typeId="6001-b2bf-4529-c07d" value="0"/>
           </costs>
-              <rules>
-        <rule name="FAQ (GW)" id="c301-d302-e303-f304" hidden="false">
-          <description>**Q.** Grimgor&apos;s bodyguards can now be armed with great weapons at no additional cost. Is this true also in a regular Orc army?
+          <rules>
+            <rule name="FAQ (GW)" id="c301-d302-e303-f304" hidden="false">
+              <description>**Q.** Grimgor&apos;s bodyguards can now be armed with great weapons at no additional cost. Is this true also in a regular Orc army?
 
 **A.** Yes.
 
 **S.** October 2004 Issue of White Dwarf Magazine (US #297 / UK #298)</description>
-          <modifiers>
-            <modifier type="set" value="true" field="hidden">
-              <conditions>
-                <condition type="lessThan" value="1" field="selections" scope="force" childId="2628-9a31-5fc9-c97e" shared="true" includeChildSelections="true" childName="Show FAQs"/>
-              </conditions>
-            </modifier>
-          </modifiers>
-        </rule>
-      </rules>
-</selectionEntry>
+              <modifiers>
+                <modifier type="set" value="true" field="hidden">
+                  <conditions>
+                    <condition type="lessThan" value="1" field="selections" scope="force" childId="2628-9a31-5fc9-c97e" shared="true" includeChildSelections="true" childName="Show FAQs"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
+            </rule>
+          </rules>
+        </selectionEntry>
         <selectionEntry type="model" import="true" name="Grimgor" hidden="false" id="930a-f7b1-e5f6-662d">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="0f7a-9e70-1204-4950" includeChildSelections="false"/>
@@ -8769,7 +8770,7 @@ Bound Spells are cast at a Power Level of 4 and can be used once per game on the
       <constraints>
         <constraint type="max" value="0" field="selections" scope="force" shared="true" id="7482-8a90-be9b-c3fc" includeChildSelections="false"/>
       </constraints>
-          <rules>
+      <rules>
         <rule name="FAQ (GW)" id="d302-e303-f304-a305" hidden="false">
           <description>**Q.** Does Borgut Facebeater count as two hero slots in Grimgor&apos;s &apos;Ardboyz?
 
@@ -8785,7 +8786,7 @@ Bound Spells are cast at a Power Level of 4 and can be used once per game on the
           </modifiers>
         </rule>
       </rules>
-</selectionEntry>
+    </selectionEntry>
     <selectionEntry id="5653-1e8a-640d-fc56" name="Grom the Paunch of Misty Mountain" hidden="true" collective="false" import="true" type="unit" page="80-81" publicationId="cc59-6466-b62e-cf5b">
       <infoLinks>
         <infoLink name="Regeneration" id="d3db-92f4-dfeb-7c27" hidden="false" type="rule" targetId="59c1-8a35-5a25-ebe1"/>
@@ -9386,46 +9387,6 @@ Fanatics are not known for their ability to get airborne...
           </modifiers>
         </modifierGroup>
       </modifierGroups>
-      <rules>
-        <rule name="FAQ (GW)" id="4078-7472-aaf9-8ed6" hidden="false">
-          <description>**Q.** If the damage from a Fanatic causes a Panic test, when is the Panic test taken?
-
-**A.** Immediately. The Fanatic rules state &quot;If a Panic test due to Fanatic casualties has already been taken and passed then another test is not needed.&quot;
-
-Note that charging units, units under compulsary movement, pursuing, etc. will keep moving through multiple Fanatics until they have taken enough casualties to require a panic test. If they take it and pass it, then they can freely continue moving through Fanatics during that turn.
-
-**S.** Orcs &amp; Goblins Army Book page 16 / Direwolf FAQ Council Interpretation</description>
-          <modifiers>
-            <modifier type="set" value="true" field="hidden">
-              <conditions>
-                <condition type="lessThan" value="1" field="selections" scope="force" childId="2628-9a31-5fc9-c97e" shared="true" includeChildSelections="true" childName="Show FAQs"/>
-              </conditions>
-            </modifier>
-          </modifiers>
-        </rule>
-      </rules>
-      <rules>
-        <rule name="FAQ (NornConsensus)" id="6249-d522-7194-09f3" hidden="false">
-          <description>**Q.** When a Night Goblin Fanatic passes through a unit that contains models of two different types - such as a monster ridden by a character, or a Squig Herd containing both Squigs and Handlers - how are the D6 Strength 5 hits distributed between the different model types?
-
-**A.** Distribute hits proportionally, rounding fractions.
-
-Against a ridden monster: randomize between rider and mount using the standard shooting distribution table (i.e., roll to see whether the hit strikes the rider or the mount, using the ratio of Wounds on the profile). A character with 2 Wounds on a monster with 6 Wounds would give a 2-in-8 (25%) chance of hitting the rider and a 6-in-8 (75%) chance of hitting the monster.
-
-Against a Squig Herd: apportion the Fanatic&apos;s hits between Squigs and Handlers according to their ratio in the current unit. For example, a unit with 9 Squigs and 3 Handlers (a 3:1 ratio) distributes 3/4 of hits to Squigs and 1/4 to Handlers, rounding to the nearest whole model. The owning player determines which specific models within each type take the wounds.
-
-This mirrors the shooting distribution rules and prevents either model type from absorbing a disproportionate share of Fanatic casualties.
-
-**S.** The Norn Consensus Historical Precedent / Rulebook pages 97-98 / Orcs &amp; Goblins Army Book / Direwolf FAQ Council Interpretation</description>
-          <modifiers>
-            <modifier type="set" value="true" field="hidden">
-              <conditions>
-                <condition type="lessThan" value="1" field="selections" scope="force" childId="2628-9a31-5fc9-c97e" shared="true" includeChildSelections="true" childName="Show FAQs"/>
-              </conditions>
-            </modifier>
-          </modifiers>
-        </rule>
-      </rules>
     </selectionEntry>
     <selectionEntry id="fde7-8ba8-08c8-7504" name="Orc Warboss" hidden="false" collective="false" import="true" type="unit">
       <infoLinks>
@@ -12457,38 +12418,6 @@ See [PDF, p.X]" field="error">
         <cost name=" Casting Dice" typeId="fcec-2340-6368-a2ba" value="0"/>
         <cost name=" Dispel Dice" typeId="6001-b2bf-4529-c07d" value="0"/>
       </costs>
-      <rules>
-        <rule name="FAQ (DireWolf)" id="c4fd-d00c-c127-7ab0" hidden="false">
-          <description>**Q.** If an Greenskin character armed with Porko&apos;s Pigstikka becomes engaged in a challenge on the turn he charges, does he still receive the additional attacks?
-
-**A.** Yes. The item states &quot;...on the turn he charges he also gets one extra Attack per rank in the enemy unit (up to a maximum of +3)&quot;. The item description does not exclude the character from gaining the additional attacks due to being engaged in a challenge.
-
-**S.** Direwolf FAQ Council Interpretation / Orcs &amp; Goblins Army Book page 31</description>
-          <modifiers>
-            <modifier type="set" value="true" field="hidden">
-              <conditions>
-                <condition type="lessThan" value="1" field="selections" scope="force" childId="2628-9a31-5fc9-c97e" shared="true" includeChildSelections="true" childName="Show FAQs"/>
-              </conditions>
-            </modifier>
-          </modifiers>
-        </rule>
-      </rules>
-      <rules>
-        <rule name="FAQ (GW)" id="4df5-156d-6b57-9a5c" hidden="false">
-          <description>**Q.** If Porko&apos;s Pigstikka is bought for a Wywern mounted Warlord, can he still use it if the steed dies?
-
-**A.** No.
-
-**S.** Anthony Reynolds - Warhammer Design Team (Online Q&amp;A on the Games Workshop Warhammer Forum)</description>
-          <modifiers>
-            <modifier type="set" value="true" field="hidden">
-              <conditions>
-                <condition type="lessThan" value="1" field="selections" scope="force" childId="2628-9a31-5fc9-c97e" shared="true" includeChildSelections="true" childName="Show FAQs"/>
-              </conditions>
-            </modifier>
-          </modifiers>
-        </rule>
-      </rules>
     </selectionEntry>
     <selectionEntry id="12de-1b8e-98e7-4d9f" name="Ulags Akk&apos;rit Axe" hidden="false" collective="false" import="true" type="upgrade">
       <constraints>
@@ -13054,38 +12983,6 @@ See [PDF, p.X]" field="error">
         <cost name=" Casting Dice" typeId="fcec-2340-6368-a2ba" value="0"/>
         <cost name=" Dispel Dice" typeId="6001-b2bf-4529-c07d" value="0"/>
       </costs>
-      <rules>
-        <rule name="FAQ (GW)" id="e3b5-1c0a-646b-fa64" hidden="false">
-          <description>**Q.** Hand of Gork - it says it can move any Orc or Goblin unit of any type. Does this mean any unit in the army (Trolls, Giants, etc), or does it mean just Orc/Goblin units (units of that race, including Snotlings)?
-
-**A.** The spell affects any Greenskin units - Orcs of all types, Gobbos of all types, and Snotlings, including chariots and pump wagons. This spell does not affect Trolls, Giants or Dogs of War which are not Orcs or Goblins. The same is true of the Waaagh! spell.
-
-**S.** Warhammer Chronicles 2004 page 116</description>
-          <modifiers>
-            <modifier type="set" value="true" field="hidden">
-              <conditions>
-                <condition type="lessThan" value="1" field="selections" scope="force" childId="2628-9a31-5fc9-c97e" shared="true" includeChildSelections="true" childName="Show FAQs"/>
-              </conditions>
-            </modifier>
-          </modifiers>
-        </rule>
-      </rules>
-      <rules>
-        <rule name="FAQ (GW)" id="7dde-0510-2ac6-639b" hidden="false">
-          <description>**Q.** How are we suppose to interpret the wording &quot;provided that the target unit (they) could charge the enemy if it was the greenskin&apos;s Movement phase&quot; which is present in the Little Waaagh! spell, The Hand of Gork and the Big Waaagh! spell, Waaagh!?
-
-**A.** Any conditions impacting the units that would keep them from charging that turn also means they are not subject to the affects of the spell. For example, if the unit has failed an Animosity check and is Squabbling, or rallied this turn they would not be able to charge. Also note that war machine crews are never allowed to charge and thus are not subject to the affects of these spells either.
-
-**S.** Gav Thorpe - Warhammer Design Team / Orcs &amp; Goblins Army Book pages 28,29 / Warhammer Annual 2002 page 20</description>
-          <modifiers>
-            <modifier type="set" value="true" field="hidden">
-              <conditions>
-                <condition type="lessThan" value="1" field="selections" scope="force" childId="2628-9a31-5fc9-c97e" shared="true" includeChildSelections="true" childName="Show FAQs"/>
-              </conditions>
-            </modifier>
-          </modifiers>
-        </rule>
-      </rules>
     </selectionEntry>
     <selectionEntry id="1617-8289-f833-dfc6" name="Warpaint" hidden="false" collective="false" import="true" type="upgrade">
       <constraints>
@@ -13181,62 +13078,6 @@ See [PDF, p.X]" field="error">
         <cost name=" Casting Dice" typeId="fcec-2340-6368-a2ba" value="0"/>
         <cost name=" Dispel Dice" typeId="6001-b2bf-4529-c07d" value="0"/>
       </costs>
-      <rules>
-        <rule name="FAQ (GW)" id="6cf9-2b0e-29d6-849c" hidden="false">
-          <description>**Q.** Hand of Gork - it says it can move any Orc or Goblin unit of any type. Does this mean any unit in the army (Trolls, Giants, etc), or does it mean just Orc/Goblin units (units of that race, including Snotlings)?
-
-**A.** The spell affects any Greenskin units - Orcs of all types, Gobbos of all types, and Snotlings, including chariots and pump wagons. This spell does not affect Trolls, Giants or Dogs of War which are not Orcs or Goblins. The same is true of the Waaagh! spell.
-
-**S.** Warhammer Chronicles 2004 page 116</description>
-          <modifiers>
-            <modifier type="set" value="true" field="hidden">
-              <conditions>
-                <condition type="lessThan" value="1" field="selections" scope="force" childId="2628-9a31-5fc9-c97e" shared="true" includeChildSelections="true" childName="Show FAQs"/>
-              </conditions>
-            </modifier>
-          </modifiers>
-        </rule>
-      </rules>
-      <rules>
-        <rule name="FAQ (GW)" id="6d0d-b927-001e-e72c" hidden="false">
-          <description>**Q.** How are we suppose to interpret the wording &quot;provided that the target unit (they) could charge the enemy if it was the greenskin&apos;s Movement phase&quot; which is present in the Little Waaagh! spell, The Hand of Gork and the Big Waaagh! spell, Waaagh!?
-
-**A.** Any conditions impacting the units that would keep them from charging that turn also means they are not subject to the affects of the spell. For example, if the unit has failed an Animosity check and is Squabbling, or rallied this turn they would not be able to charge. Also note that war machine crews are never allowed to charge and thus are not subject to the affects of these spells either.
-
-**S.** Gav Thorpe - Warhammer Design Team / Orcs &amp; Goblins Army Book pages 28,29 / Warhammer Annual 2002 page 20</description>
-          <modifiers>
-            <modifier type="set" value="true" field="hidden">
-              <conditions>
-                <condition type="lessThan" value="1" field="selections" scope="force" childId="2628-9a31-5fc9-c97e" shared="true" includeChildSelections="true" childName="Show FAQs"/>
-              </conditions>
-            </modifier>
-          </modifiers>
-        </rule>
-      </rules>
-      <rules>
-        <rule name="FAQ (DireWolf)" id="3e8d-1cf3-71c1-7117" hidden="false">
-          <description>**Q.** What happens when the Big Waaagh! spell, Waaagh! is cast and both sides are using Orc &amp; Goblin armies?
-
-**A.** If both players have units that could charge if it were their movement phase then do the following:
-
-1. Determine all eligible units at the time the spell is cast and mark them with a dice or counter. Marking them is necessary to avoid confusion once the enemy units start moving as units which could not charge when the spell was cast do NOT become eligible to move simply because enemy units subsequently move into range while working out the spell results.
-
-2. The player who cast the spell chooses an eligible unit of his own and charges with it as outlined in the spell.
-
-3. The other player chooses an eligible unit of his own and charges with it as outlined in the spell.
-
-4. Repeat steps 1 and 2 until all eligible units have charged.
-
-**S.** Direwolf FAQ Council Interpretation / Orcs &amp; Goblins Army Book page 29</description>
-          <modifiers>
-            <modifier type="set" value="true" field="hidden">
-              <conditions>
-                <condition type="lessThan" value="1" field="selections" scope="force" childId="2628-9a31-5fc9-c97e" shared="true" includeChildSelections="true" childName="Show FAQs"/>
-              </conditions>
-            </modifier>
-          </modifiers>
-        </rule>
-      </rules>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Orc Boar Chariot" hidden="false" id="ca2a-ff41-6666-8155" collective="false">
       <modifiers>
@@ -13889,22 +13730,20 @@ See [PDF, p.X]" field="error">
     <rule id="23f9-c5d1-7c15-0c4c" name="Animosity" publicationId="7dda-637b-31ad-951c" page="8" hidden="false">
       <description>Subject to animosity</description>
     </rule>
-      <rule name="FAQ (NornConsensus)" id="378b-d7a4-6c99-49b6" hidden="false">
-        <description>**Q.** When an Animosity result of &quot;We&apos;ll Show &apos;em&quot; is generated does the Greenskin unit always have to move towards an enemy unit it has an existing line of sight to?
+    <rule name="FAQ (NornConsensus)" id="378b-d7a4-6c99-49b6" hidden="false">
+      <description>**Q.** When an Animosity result of &quot;We&apos;ll Show &apos;em&quot; is generated does the Greenskin unit always have to move towards an enemy unit it has an existing line of sight to?
 
 **A.** No. The unit immediately makes a full normal move (not a march move) towards the nearest enemy unit, regardless of whether or not the Greenskin unit had line of sight to the enemy unit when the result was generated. While moving towards the nearest enemy unit, the Greenskin unit deducts the usual penalties for terrain, turning, etc.
 
-**S.** Direwolf FAQ Council Interpretation / Orcs &amp; Goblins Army Book page 9
-</description>
-        <modifiers>
-          <modifier type="set" value="true" field="hidden">
-              <conditions>
-                <condition type="lessThan" value="1" field="selections" scope="force" childId="2628-9a31-5fc9-c97e" shared="true" includeChildSelections="true" childName="Show FAQs"/>
-              </conditions>
-          </modifier>
-        </modifiers>
-      </rule>
-
+**S.** Direwolf FAQ Council Interpretation / Orcs &amp; Goblins Army Book page 9</description>
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="lessThan" value="1" field="selections" scope="force" childId="2628-9a31-5fc9-c97e" shared="true" includeChildSelections="true" childName="Show FAQs"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+    </rule>
     <rule id="f457-297e-425b-75d4" name="Ignore Goblin Panic" publicationId="7dda-637b-31ad-951c" page="6" hidden="false">
       <description>Orcs expect the smaller greenskins to run awayy and it doesn&apos;t really surprise them when they do. The sight of fleeing Goblins and Snotlings simply reminds the bigger and bolder Orcs why they are best. Consequently when a Goblin unit. Snotling Swarm or Snotling Pump Wagon is destroyed, breaks or flees pat. Orc units do not need to test for panic. See the Viarhammer rulebook. pages 80-81</description>
     </rule>
@@ -13923,109 +13762,100 @@ Note that the bonus armour save for using a hand weapon and shield does not appl
     <rule id="b9cb-9cdd-44c3-ba52" name="Fear Elves" publicationId="7dda-637b-31ad-951c" page="6" hidden="false">
       <description>Fear Elves: All Goblins dislike fighting Elves of any kind because they &apos;stink funny and because their haughty manner unnerves the little greenskins. A unit of Goblin troops therefore fears any unit of Elves that it does not outnumber by at least two to one. Count any Orcs. Squigs or anything else in the unit as well as the Gobbos. See pages 10-41 of the Warhammer rulebook for the rules on Unit Strength. The rules  for fear an on page 81 of the Warhammer rulebook.</description>
     </rule>
-      <rule name="FAQ (GW)" id="30de-bccd-5d14-4e18" hidden="false">
-        <description>**Q.** Goblin Wolf Chariots, Goblin Rock Lobbers, Goblin Spear Chukkas, and Goblin Doom Diver Catapults do not include &quot;Fear Elves&quot; in the Special Rules section of thier Unit Entry boxes. Was this intentional or an oversight?
+    <rule name="FAQ (GW)" id="30de-bccd-5d14-4e18" hidden="false">
+      <description>**Q.** Goblin Wolf Chariots, Goblin Rock Lobbers, Goblin Spear Chukkas, and Goblin Doom Diver Catapults do not include &quot;Fear Elves&quot; in the Special Rules section of thier Unit Entry boxes. Was this intentional or an oversight?
 
 **A.** It was intentional. The Orcs &amp; Goblins Army Book states &quot;Note: The Fear Elves, Animosity and Hatred rules described above only apply to goblin infantry or cavalry units, and characters. They do not apply to war machines, Chariots, Fanatics or Squigs who are just too crazed or brainless to care. Only big mobs of Goblins are affected by these wayward tendencies as they goad each other into acts of cowardice, betrayal and petty vindictiveness.&quot;
 
-**S.** Orcs &amp; Goblins Army Book page 13
-</description>
-        <modifiers>
-          <modifier type="set" value="true" field="hidden">
-              <conditions>
-                <condition type="lessThan" value="1" field="selections" scope="force" childId="2628-9a31-5fc9-c97e" shared="true" includeChildSelections="true" childName="Show FAQs"/>
-              </conditions>
-          </modifier>
-        </modifiers>
-      </rule>
-      <rule name="FAQ (GW)" id="dc56-2321-3cdc-46e1" hidden="false">
-        <description>**Q.** Does the exemption regarding &quot;Fear Elves&quot; still apply in situations where a Goblin character is riding in a chariot or has joined a war machine?
+**S.** Orcs &amp; Goblins Army Book page 13</description>
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="lessThan" value="1" field="selections" scope="force" childId="2628-9a31-5fc9-c97e" shared="true" includeChildSelections="true" childName="Show FAQs"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+    </rule>
+    <rule name="FAQ (GW)" id="dc56-2321-3cdc-46e1" hidden="false">
+      <description>**Q.** Does the exemption regarding &quot;Fear Elves&quot; still apply in situations where a Goblin character is riding in a chariot or has joined a war machine?
 
 **A.** Yes it does. The Rulebook states &quot;If a character is liable to a Terror or Fear test which doesn&apos;t apply to the rest of the unit, he can ignore any tests.&quot;
 
-**S.** Rulebook page 100
-</description>
-        <modifiers>
-          <modifier type="set" value="true" field="hidden">
-              <conditions>
-                <condition type="lessThan" value="1" field="selections" scope="force" childId="2628-9a31-5fc9-c97e" shared="true" includeChildSelections="true" childName="Show FAQs"/>
-              </conditions>
-          </modifier>
-        </modifiers>
-      </rule>
-
+**S.** Rulebook page 100</description>
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="lessThan" value="1" field="selections" scope="force" childId="2628-9a31-5fc9-c97e" shared="true" includeChildSelections="true" childName="Show FAQs"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+    </rule>
     <rule id="01cc-ed1b-58ba-0cd6" name="Frenzy: Savage Orcs " publicationId="7dda-637b-31ad-951c" page="6" hidden="false">
       <description>Frenzy: Savage Orcs are wild and ferocious fighters and are therefore affected by the rules for frenzy. See page 84 of the Warhammer rulebook.</description>
     </rule>
     <rule id="e8d6-cd4a-7353-54a7" name="Warpaint" hidden="false">
       <description>Warpaint: Some Savage Orcs adorn themselves with warpaint, tattoos and charms in the belief they will attract the favour of Gork and Mork. Such is a Savage Orc&apos;s faith in his warpaint that he gets a 6+ Ward save. A Savage Ore with warpaint may not wear armour, though he may carry a shield.</description>
     </rule>
-      <rule name="FAQ (GW)" id="a261-c444-0ffa-4a73" hidden="false">
-        <description>**Q.** Can Savage Orc Characters (shield option only) take magic armour, or magic shields only?
+    <rule name="FAQ (GW)" id="a261-c444-0ffa-4a73" hidden="false">
+      <description>**Q.** Can Savage Orc Characters (shield option only) take magic armour, or magic shields only?
 
 **A.** Magic Shields only, as anything else in Magic Armour counts as armour, which they cannot use!
 
-**S.** Warhammer Chronicles 2004 page 116
-</description>
-        <modifiers>
-          <modifier type="set" value="true" field="hidden">
-              <conditions>
-                <condition type="lessThan" value="1" field="selections" scope="force" childId="2628-9a31-5fc9-c97e" shared="true" includeChildSelections="true" childName="Show FAQs"/>
-              </conditions>
-          </modifier>
-        </modifiers>
-      </rule>
-
+**S.** Warhammer Chronicles 2004 page 116</description>
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="lessThan" value="1" field="selections" scope="force" childId="2628-9a31-5fc9-c97e" shared="true" includeChildSelections="true" childName="Show FAQs"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+    </rule>
     <rule id="4b7d-a55f-2761-127c" name="Big ‘Uns " hidden="false">
       <description>Big ‘Uns : The meanest and strongest Orcs in a tribe often fight together in a single mob. Sometimes they fight as Boar boyz, sometimes on foot - it depends on the tribe.
 Choose up to one unit allowed in the army to upgrade to Beatins and pay the appropriate points. This may be a unit of Orc Bon. Savage Orc Bon. Orc !kat Bos-z or Savage Orc Boar Bon. Whichever type of unit you choose to upgrade you must have at least as many normal models of that type in other units before you take the Bigtns. You may only ever have one unit of Biatins in any army. A unit of Miens may carry a masa standard wonh up to 50 points. This is in addition to any magical banners that would normally be allowed to units of that type. So, for example. if your Bigtris are Boar Boys then both they and one unit of normal Boar Bon may take a magic banner.</description>
     </rule>
-      <rule name="FAQ (GW)" id="54e5-4c13-4f49-4c4f" hidden="false">
-        <description>**Q.** If I want to field a unit of Big&apos;Uns, what does &quot;type&quot; refer to in the statement from the O&amp;G book, &quot;Whichever type of unit you choose to upgrade you must have at least as many normal models of that type&quot;?
+    <rule name="FAQ (GW)" id="54e5-4c13-4f49-4c4f" hidden="false">
+      <description>**Q.** If I want to field a unit of Big&apos;Uns, what does &quot;type&quot; refer to in the statement from the O&amp;G book, &quot;Whichever type of unit you choose to upgrade you must have at least as many normal models of that type&quot;?
 
 **A.** Each of the four listed units is a distinct type: Orc Boyz, Savage Orc Boyz, Orc Boar Boyz or Savage Orc Boar Boyz. E.g., in order to field a unit of 30 Orc Boyz Big&apos;Uns, you must field at least 30 normal Orc Boyz - either 1 unit of 30, a unit of 20 and a unit of 10, etc. In order to field a unit of 10 Savage Orc Boar Boyz Big&apos;Uns, you must have at least 10 Savage Orc Boar Boyz in the army, etc.
 
-**S.** Orcs &amp; Goblins Army Book page 6
-</description>
-        <modifiers>
-          <modifier type="set" value="true" field="hidden">
-              <conditions>
-                <condition type="lessThan" value="1" field="selections" scope="force" childId="2628-9a31-5fc9-c97e" shared="true" includeChildSelections="true" childName="Show FAQs"/>
-              </conditions>
-          </modifier>
-        </modifiers>
-      </rule>
-      <rule name="FAQ (GW)" id="0baa-f726-8bd2-469d" hidden="false">
-        <description>**Q.** If I want to field a unit of Big&apos;Uns, do the regular models need to all be in a single unit?
+**S.** Orcs &amp; Goblins Army Book page 6</description>
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="lessThan" value="1" field="selections" scope="force" childId="2628-9a31-5fc9-c97e" shared="true" includeChildSelections="true" childName="Show FAQs"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+    </rule>
+    <rule name="FAQ (GW)" id="0baa-f726-8bd2-469d" hidden="false">
+      <description>**Q.** If I want to field a unit of Big&apos;Uns, do the regular models need to all be in a single unit?
 
 **A.** No. The rule states, &quot;Whichever type of unit you choose to upgrade you must have at least as many normal models of that type in other units before you take the Big&apos;Uns.&quot; It does not state that these need to be in the same unit. Also, note that it does explicitly state that the normal models are in &quot;other units&quot; (i.e., it is plural).
 
-**S.** Orcs &amp; Goblins Army Book page 6
-</description>
-        <modifiers>
-          <modifier type="set" value="true" field="hidden">
-              <conditions>
-                <condition type="lessThan" value="1" field="selections" scope="force" childId="2628-9a31-5fc9-c97e" shared="true" includeChildSelections="true" childName="Show FAQs"/>
-              </conditions>
-          </modifier>
-        </modifiers>
-      </rule>
-      <rule name="FAQ (GW)" id="cb59-be8d-7911-4e64" hidden="false">
-        <description>**Q.** If I want to field a unit of Big&apos;Uns, do the normal models of the same type have to be armed in the same manner as the Big&apos;Un unit?
+**S.** Orcs &amp; Goblins Army Book page 6</description>
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="lessThan" value="1" field="selections" scope="force" childId="2628-9a31-5fc9-c97e" shared="true" includeChildSelections="true" childName="Show FAQs"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+    </rule>
+    <rule name="FAQ (GW)" id="cb59-be8d-7911-4e64" hidden="false">
+      <description>**Q.** If I want to field a unit of Big&apos;Uns, do the normal models of the same type have to be armed in the same manner as the Big&apos;Un unit?
 
 **A.** No. The rule states, &quot;Whichever type of unit you choose to upgrade you must have at least as many normal models of that type in other units before you take the Big&apos;Uns.&quot; It does not state that these need to be armed in the same way.
 
-**S.** Orcs &amp; Goblins Army Book page 6
-</description>
-        <modifiers>
-          <modifier type="set" value="true" field="hidden">
-              <conditions>
-                <condition type="lessThan" value="1" field="selections" scope="force" childId="2628-9a31-5fc9-c97e" shared="true" includeChildSelections="true" childName="Show FAQs"/>
-              </conditions>
-          </modifier>
-        </modifiers>
-      </rule>
-
+**S.** Orcs &amp; Goblins Army Book page 6</description>
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="lessThan" value="1" field="selections" scope="force" childId="2628-9a31-5fc9-c97e" shared="true" includeChildSelections="true" childName="Show FAQs"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+    </rule>
     <rule id="0f2a-c100-8eb9-7490" name="Quell Animosity" hidden="false">
       <description>Quell Animosity: Black Orcs do not test for Animosity. Furthermore, the stem scowls and menacing sneers of the Black Orcs are so threatening that a unit which fails an Animosity test when led by a Black Orc character, or within 6&quot; of a Black Orc character or unit, will ignore the roll and must immediately roll again. If this second roll is also failed then even the menacing presence of the Black Ores can&apos;t keep the greenskins in order, and a roll on the Animosity table is taken as usual. If the Black Orcs are fleeing then they cannot quell Animosity in other units nearby.</description>
     </rule>
@@ -14256,22 +14086,20 @@ The &apos;Itty Ring contains the &apos;Eadbutt spell described in the spells of 
     <rule id="0eca-6895-4217-9c4d" name="MORK&apos;S SPIRIT-TOTEM" publicationId="7dda-637b-31ad-951c" page="33" hidden="false">
       <description>The unit carrying Monk&apos;s Spirit-Intern gains Magic Resistance (1). In addition. any attempt to dispel any enemy spell that isn&apos;t cast at the unit gains + 1 to its Dispel roll. Finally, no enemy Wizard in contact with the unit carrysing Mork&apos;s Splrit•Totem can cast a spell at all – good old Mork stops &apos;em.</description>
     </rule>
-      <rule name="FAQ (GW)" id="fe75-a378-9771-4c11" hidden="false">
-        <description>**Q.** If an Orc and Goblin army has both the Staff of sorcery and Mork&apos;s Spirit Totem do they get a +2 modifier to their Dispel roll (are the affects of the two magic items cumulative)?
+    <rule name="FAQ (GW)" id="fe75-a378-9771-4c11" hidden="false">
+      <description>**Q.** If an Orc and Goblin army has both the Staff of sorcery and Mork&apos;s Spirit Totem do they get a +2 modifier to their Dispel roll (are the affects of the two magic items cumulative)?
 
 **A.** In this case, yes they do get +2 to dispel.
 
-**S.** warhammer Chronicles 2004 page 116
-</description>
-        <modifiers>
-          <modifier type="set" value="true" field="hidden">
-              <conditions>
-                <condition type="lessThan" value="1" field="selections" scope="force" childId="2628-9a31-5fc9-c97e" shared="true" includeChildSelections="true" childName="Show FAQs"/>
-              </conditions>
-          </modifier>
-        </modifiers>
-      </rule>
-
+**S.** warhammer Chronicles 2004 page 116</description>
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="lessThan" value="1" field="selections" scope="force" childId="2628-9a31-5fc9-c97e" shared="true" includeChildSelections="true" childName="Show FAQs"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+    </rule>
     <rule id="75aa-b73d-461c-cf4f" name="ROWDY GROTT&apos;S BIG RED RAGGEDY BANNER" publicationId="7dda-637b-31ad-951c" page="33" hidden="false">
       <description>Common Goblins (including characters) in a unit with Rowdy Grott&apos;s Rig Red Raggedy Banner get a + 1 Leadership bonus up to a maximum value of 9.</description>
     </rule>
@@ -14290,21 +14118,20 @@ The &apos;Itty Ring contains the &apos;Eadbutt spell described in the spells of 
     <rule id="a222-066e-a74e-f255" name="NOGG&apos;S BANNER OF BUTCHERY" publicationId="7dda-637b-31ad-951c" page="33" hidden="false">
       <description>The unit carrying the Banner of Butchery may. once during the battle. add + 1 Attack to each model fighting tor that turn. In the case of mounted models only the rider gets the bonus, not the mount. Once used. the banner has no further effect.</description>
     </rule>
-      <rule name="FAQ (GW)" id="9f2c-3e5a-71b6-c840" hidden="false">
-        <description>**Q.** Does the Banner of Butchery&apos;s one-time +1 Attack apply to the whole unit, or only to models in the front rank? Does it apply to mounted models&apos; mounts as well as their riders?
+    <rule name="FAQ (GW)" id="9f2c-3e5a-71b6-c840" hidden="false">
+      <description>**Q.** Does the Banner of Butchery&apos;s one-time +1 Attack apply to the whole unit, or only to models in the front rank? Does it apply to mounted models&apos; mounts as well as their riders?
 
 **A.** It applies to every model in the unit fighting that turn, including a second fighting rank (such as spearmen), not just the front rank - the banner&apos;s own wording grants the bonus to &quot;each model fighting for that turn.&quot; For mounted models, only the rider gets the bonus; the mount does not.
 
-**S.** GW-JadeGriffon (Joe), Games Workshop staff, official eshare rules board / Orcs &amp; Goblins Army Book (Banner of Butchery)
-</description>
-        <modifiers>
-          <modifier type="set" value="true" field="hidden">
-              <conditions>
-                <condition type="lessThan" value="1" field="selections" scope="force" childId="2628-9a31-5fc9-c97e" shared="true" includeChildSelections="true" childName="Show FAQs"/>
-              </conditions>
-          </modifier>
-        </modifiers>
-      </rule>
+**S.** GW-JadeGriffon (Joe), Games Workshop staff, official eshare rules board / Orcs &amp; Goblins Army Book (Banner of Butchery)</description>
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="lessThan" value="1" field="selections" scope="force" childId="2628-9a31-5fc9-c97e" shared="true" includeChildSelections="true" childName="Show FAQs"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+    </rule>
     <rule id="2339-e55f-1653-6ed3" name="THE BASHIN&apos; FLAG OF BORK" publicationId="7dda-637b-31ad-951c" page="33" hidden="false">
       <description>The unit which carries the Bashin&apos; Flag of Bork ignores the first faded Animosity roll of the game - it passes the test instead. Any further rolls are taken as normal (even the spirit of Bork Crazy-Hear can only do so much).</description>
     </rule>
@@ -14369,97 +14196,90 @@ This magic item may only be used with the army list below. Only one character i
 
 Note. Originally, Grimgor&apos;s bodyguards were defined as having additional hand weapons as these were the only models available. Since then the range has expanded to include Black Orcs with great weapons, so if you wish, you may arm Grimgor&apos;s bodyguard with these instead.</description>
     </rule>
-      <rule name="FAQ (GW)" id="03eb-a499-37ff-4095" hidden="false">
-        <description>**Q.** Can every Orc unit be Big &apos;Uns, or should there be at least the same number of common Orcs as in the O&amp;G army list?
+    <rule name="FAQ (GW)" id="03eb-a499-37ff-4095" hidden="false">
+      <description>**Q.** Can every Orc unit be Big &apos;Uns, or should there be at least the same number of common Orcs as in the O&amp;G army list?
 
 **A.** You can have as many Big &apos;Uns in the army as you want without the need to have the same number of &quot;normal&quot; Orcs. Thus, if you wanted, you could have an entire army of Big &apos;Uns!
 
-**S.** October 2004 Issue of White Dwarf Magazine (US #297 / UK #298)
-</description>
-        <modifiers>
-          <modifier type="set" value="true" field="hidden">
-              <conditions>
-                <condition type="lessThan" value="1" field="selections" scope="force" childId="2628-9a31-5fc9-c97e" shared="true" includeChildSelections="true" childName="Show FAQs"/>
-              </conditions>
-          </modifier>
-        </modifiers>
-      </rule>
-      <rule name="FAQ (GW)" id="a276-d66d-ff97-4b35" hidden="false">
-        <description>**Q.** Can every Big &apos;Un and Black Orc unit carry a magic Standard?
+**S.** October 2004 Issue of White Dwarf Magazine (US #297 / UK #298)</description>
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="lessThan" value="1" field="selections" scope="force" childId="2628-9a31-5fc9-c97e" shared="true" includeChildSelections="true" childName="Show FAQs"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+    </rule>
+    <rule name="FAQ (GW)" id="a276-d66d-ff97-4b35" hidden="false">
+      <description>**Q.** Can every Big &apos;Un and Black Orc unit carry a magic Standard?
 
 **A.** Any unit of Black Orcs or Big &apos;Uns can have a magic banner.
 
-**S.** October 2004 Issue of White Dwarf Magazine (US #297 / UK #298)
-</description>
-        <modifiers>
-          <modifier type="set" value="true" field="hidden">
-              <conditions>
-                <condition type="lessThan" value="1" field="selections" scope="force" childId="2628-9a31-5fc9-c97e" shared="true" includeChildSelections="true" childName="Show FAQs"/>
-              </conditions>
-          </modifier>
-        </modifiers>
-      </rule>
-      <rule name="FAQ (GW)" id="1222-896f-4346-4d3c" hidden="false">
-        <description>**Q.** There must be &quot;more&quot; Warbosses/Bigbosses than Great Shamen/Shamen. Does this mean &quot;at least one more&quot; or &quot;at least the same number&quot;?
+**S.** October 2004 Issue of White Dwarf Magazine (US #297 / UK #298)</description>
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="lessThan" value="1" field="selections" scope="force" childId="2628-9a31-5fc9-c97e" shared="true" includeChildSelections="true" childName="Show FAQs"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+    </rule>
+    <rule name="FAQ (GW)" id="1222-896f-4346-4d3c" hidden="false">
+      <description>**Q.** There must be &quot;more&quot; Warbosses/Bigbosses than Great Shamen/Shamen. Does this mean &quot;at least one more&quot; or &quot;at least the same number&quot;?
 
 **A.** More means MORE! There must be MORE Warbosses and Bigbosses in total than there are Great Shamans and Shamans.
 
-**S.** October 2004 Issue of White Dwarf Magazine (US #297 / UK #298)
-</description>
-        <modifiers>
-          <modifier type="set" value="true" field="hidden">
-              <conditions>
-                <condition type="lessThan" value="1" field="selections" scope="force" childId="2628-9a31-5fc9-c97e" shared="true" includeChildSelections="true" childName="Show FAQs"/>
-              </conditions>
-          </modifier>
-        </modifiers>
-      </rule>
-      <rule name="FAQ (GW)" id="c870-6300-3436-479d" hidden="false">
-        <description>**Q.** Black Orc characters only take up an extra Hero slot if they are mounted. Do they count as mounted if they are riding a Chariot?
+**S.** October 2004 Issue of White Dwarf Magazine (US #297 / UK #298)</description>
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="lessThan" value="1" field="selections" scope="force" childId="2628-9a31-5fc9-c97e" shared="true" includeChildSelections="true" childName="Show FAQs"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+    </rule>
+    <rule name="FAQ (GW)" id="c870-6300-3436-479d" hidden="false">
+      <description>**Q.** Black Orc characters only take up an extra Hero slot if they are mounted. Do they count as mounted if they are riding a Chariot?
 
 **A.** Yes.
 
-**S.** October 2004 Issue of White Dwarf Magazine (US #297 / UK #298)
-</description>
-        <modifiers>
-          <modifier type="set" value="true" field="hidden">
-              <conditions>
-                <condition type="lessThan" value="1" field="selections" scope="force" childId="2628-9a31-5fc9-c97e" shared="true" includeChildSelections="true" childName="Show FAQs"/>
-              </conditions>
-          </modifier>
-        </modifiers>
-      </rule>
-      <rule name="FAQ (GW)" id="f4ed-8b07-e7ce-479a" hidden="false">
-        <description>**Q.** How big should the Effigy of Gork be?
+**S.** October 2004 Issue of White Dwarf Magazine (US #297 / UK #298)</description>
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="lessThan" value="1" field="selections" scope="force" childId="2628-9a31-5fc9-c97e" shared="true" includeChildSelections="true" childName="Show FAQs"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+    </rule>
+    <rule name="FAQ (GW)" id="f4ed-8b07-e7ce-479a" hidden="false">
+      <description>**Q.** How big should the Effigy of Gork be?
 
 **A.** A movement tray (100mm x 75mm) is about the most suitable size. See the pictures on p.60 of the Storm of Chaos book for two examples of Effigies.
 
-**S.** October 2004 Issue of White Dwarf Magazine (US #297 / UK #298)
-</description>
-        <modifiers>
-          <modifier type="set" value="true" field="hidden">
-              <conditions>
-                <condition type="lessThan" value="1" field="selections" scope="force" childId="2628-9a31-5fc9-c97e" shared="true" includeChildSelections="true" childName="Show FAQs"/>
-              </conditions>
-          </modifier>
-        </modifiers>
-      </rule>
-      <rule name="FAQ (GW)" id="521a-0f1b-9cf1-4953" hidden="false">
-        <description>**Q.** Can a Grimgor's 'Ardboyz army hire Dogs of War / Regiments of Renown units?
+**S.** October 2004 Issue of White Dwarf Magazine (US #297 / UK #298)</description>
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="lessThan" value="1" field="selections" scope="force" childId="2628-9a31-5fc9-c97e" shared="true" includeChildSelections="true" childName="Show FAQs"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+    </rule>
+    <rule name="FAQ (GW)" id="521a-0f1b-9cf1-4953" hidden="false">
+      <description>**Q.** Can a Grimgor&apos;s &apos;Ardboyz army hire Dogs of War / Regiments of Renown units?
 
-**A.** No. Dogs of War / Regiments of Renown are not listed as an option in the army list. The only exception to this is Ruglud's Armoured Orcs, which may be hired using a Rare slot as specifically noted in the army list.
+**A.** No. Dogs of War / Regiments of Renown are not listed as an option in the army list. The only exception to this is Ruglud&apos;s Armoured Orcs, which may be hired using a Rare slot as specifically noted in the army list.
 
-**S.** Storm of Chaos Book page 58 / Anthony Reynolds - Warhammer Design Team
-</description>
-        <modifiers>
-          <modifier type="set" value="true" field="hidden">
-              <conditions>
-                <condition type="lessThan" value="1" field="selections" scope="force" childId="2628-9a31-5fc9-c97e" shared="true" includeChildSelections="true" childName="Show FAQs"/>
-              </conditions>
-          </modifier>
-        </modifiers>
-      </rule>
-
+**S.** Storm of Chaos Book page 58 / Anthony Reynolds - Warhammer Design Team</description>
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="lessThan" value="1" field="selections" scope="force" childId="2628-9a31-5fc9-c97e" shared="true" includeChildSelections="true" childName="Show FAQs"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+    </rule>
     <rule name="The Facebeater" id="8e29-41c5-d3ae-77af" hidden="false" page="57" publicationId="d2ec-1dc7-f0d5-acbb">
       <description>If Borgut fights in a challenge, then at the beginning of the first Close Combat phase of the challenge, he can smash his thick Orc skull into the face of his opponent or any monstrous mount they may be riding (note this does not include steeds). This is in addition to his normal attacks, and is resolved before any other attacks in the challenge. If the attack hits, it is worked out at Strength 7 and if the recipient of Borgut&apos;s &apos;eadbutt suffers a wound then he/she/it counts as WS1 for the rest of the Close Combat phase and will attack last, regardless of charging, magic items or any other bonuses. If this mighty &apos;eadbutt kills his opponent, Borgut should still make his remaining attacks to calculate overkill for the purposes of combat resolution.</description>
     </rule>
@@ -15679,13 +15499,13 @@ If two or more barrels set around the tower go off at the same time, roll for 
     <entryLink import="true" name="Al Muktar&apos;s Desert Dogs" hidden="true" id="b256-efe8-92a1-5d11" type="selectionEntry" targetId="22e7-a415-2e0e-a39f">
       <modifierGroups>
         <modifierGroup type="and">
-        <conditions>
-          <condition type="atLeast" value="1" field="selections" scope="force" childId="6a7d-7d85-8d7e-cbce" shared="true" includeChildSelections="true" childName="Mercenaries and Regiments of Renown"/>
-        </conditions>
-        <modifiers>
-          <modifier type="set" value="false" field="hidden"/>
-        </modifiers>
-      </modifierGroup>
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="6a7d-7d85-8d7e-cbce" shared="true" includeChildSelections="true" childName="Mercenaries and Regiments of Renown"/>
+          </conditions>
+          <modifiers>
+            <modifier type="set" value="false" field="hidden"/>
+          </modifiers>
+        </modifierGroup>
       </modifierGroups>
       <modifiers>
         <modifier type="set" value="true" field="hidden">
@@ -15698,13 +15518,13 @@ If two or more barrels set around the tower go off at the same time, roll for 
     <entryLink import="true" name="Bearmen of Urslo" hidden="true" id="57f3-543a-05b3-c3ba" type="selectionEntry" targetId="ab79-9343-3a3d-ff06">
       <modifierGroups>
         <modifierGroup type="and">
-        <conditions>
-          <condition type="atLeast" value="1" field="selections" scope="force" childId="6a7d-7d85-8d7e-cbce" shared="true" includeChildSelections="true" childName="Mercenaries and Regiments of Renown"/>
-        </conditions>
-        <modifiers>
-          <modifier type="set" value="false" field="hidden"/>
-        </modifiers>
-      </modifierGroup>
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="6a7d-7d85-8d7e-cbce" shared="true" includeChildSelections="true" childName="Mercenaries and Regiments of Renown"/>
+          </conditions>
+          <modifiers>
+            <modifier type="set" value="false" field="hidden"/>
+          </modifiers>
+        </modifierGroup>
       </modifierGroups>
       <modifiers>
         <modifier type="set" value="true" field="hidden">
@@ -15717,13 +15537,13 @@ If two or more barrels set around the tower go off at the same time, roll for 
     <entryLink import="true" name="Braganza&apos;s Besiegers" hidden="true" id="a2e1-54dc-4e4f-37fe" type="selectionEntry" targetId="63b1-1724-ee36-fa68">
       <modifierGroups>
         <modifierGroup type="and">
-        <conditions>
-          <condition type="atLeast" value="1" field="selections" scope="force" childId="6a7d-7d85-8d7e-cbce" shared="true" includeChildSelections="true" childName="Mercenaries and Regiments of Renown"/>
-        </conditions>
-        <modifiers>
-          <modifier type="set" value="false" field="hidden"/>
-        </modifiers>
-      </modifierGroup>
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="6a7d-7d85-8d7e-cbce" shared="true" includeChildSelections="true" childName="Mercenaries and Regiments of Renown"/>
+          </conditions>
+          <modifiers>
+            <modifier type="set" value="false" field="hidden"/>
+          </modifiers>
+        </modifierGroup>
       </modifierGroups>
       <modifiers>
         <modifier type="set" value="true" field="hidden">
@@ -15736,13 +15556,13 @@ If two or more barrels set around the tower go off at the same time, roll for 
     <entryLink import="true" name="Bronzino&apos;s Galloper Guns" hidden="true" id="8e4d-5be9-662c-f757" type="selectionEntry" targetId="3f74-0a3b-478e-bac3">
       <modifierGroups>
         <modifierGroup type="and">
-        <conditions>
-          <condition type="atLeast" value="1" field="selections" scope="force" childId="6a7d-7d85-8d7e-cbce" shared="true" includeChildSelections="true" childName="Mercenaries and Regiments of Renown"/>
-        </conditions>
-        <modifiers>
-          <modifier type="set" value="false" field="hidden"/>
-        </modifiers>
-      </modifierGroup>
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="6a7d-7d85-8d7e-cbce" shared="true" includeChildSelections="true" childName="Mercenaries and Regiments of Renown"/>
+          </conditions>
+          <modifiers>
+            <modifier type="set" value="false" field="hidden"/>
+          </modifiers>
+        </modifierGroup>
       </modifierGroups>
       <modifiers>
         <modifier type="set" value="true" field="hidden">
@@ -15755,13 +15575,13 @@ If two or more barrels set around the tower go off at the same time, roll for 
     <entryLink import="true" name="Golgfag&apos;s Ogres" hidden="true" id="9bb4-353c-fcec-01c0" type="selectionEntry" targetId="db7e-cfeb-cef5-d034">
       <modifierGroups>
         <modifierGroup type="and">
-        <conditions>
-          <condition type="atLeast" value="1" field="selections" scope="force" childId="6a7d-7d85-8d7e-cbce" shared="true" includeChildSelections="true" childName="Mercenaries and Regiments of Renown"/>
-        </conditions>
-        <modifiers>
-          <modifier type="set" value="false" field="hidden"/>
-        </modifiers>
-      </modifierGroup>
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="6a7d-7d85-8d7e-cbce" shared="true" includeChildSelections="true" childName="Mercenaries and Regiments of Renown"/>
+          </conditions>
+          <modifiers>
+            <modifier type="set" value="false" field="hidden"/>
+          </modifiers>
+        </modifierGroup>
       </modifierGroups>
       <modifiers>
         <modifier type="set" value="true" field="hidden">
@@ -15774,13 +15594,13 @@ If two or more barrels set around the tower go off at the same time, roll for 
     <entryLink import="true" name="Leopold&apos;s Leopard Company" hidden="true" id="ba0c-91d0-b429-9324" type="selectionEntry" targetId="8848-c408-d8ff-97d9">
       <modifierGroups>
         <modifierGroup type="and">
-        <conditions>
-          <condition type="atLeast" value="1" field="selections" scope="force" childId="6a7d-7d85-8d7e-cbce" shared="true" includeChildSelections="true" childName="Mercenaries and Regiments of Renown"/>
-        </conditions>
-        <modifiers>
-          <modifier type="set" value="false" field="hidden"/>
-        </modifiers>
-      </modifierGroup>
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="6a7d-7d85-8d7e-cbce" shared="true" includeChildSelections="true" childName="Mercenaries and Regiments of Renown"/>
+          </conditions>
+          <modifiers>
+            <modifier type="set" value="false" field="hidden"/>
+          </modifiers>
+        </modifierGroup>
       </modifierGroups>
       <modifiers>
         <modifier type="set" value="true" field="hidden">
@@ -15793,13 +15613,13 @@ If two or more barrels set around the tower go off at the same time, roll for 
     <entryLink import="true" name="Lumpin Croop&apos;s Fighting Cocks" hidden="true" id="3226-b052-e535-a3f4" type="selectionEntry" targetId="2a88-f6ee-0aee-21d9">
       <modifierGroups>
         <modifierGroup type="and">
-        <conditions>
-          <condition type="atLeast" value="1" field="selections" scope="force" childId="6a7d-7d85-8d7e-cbce" shared="true" includeChildSelections="true" childName="Mercenaries and Regiments of Renown"/>
-        </conditions>
-        <modifiers>
-          <modifier type="set" value="false" field="hidden"/>
-        </modifiers>
-      </modifierGroup>
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="6a7d-7d85-8d7e-cbce" shared="true" includeChildSelections="true" childName="Mercenaries and Regiments of Renown"/>
+          </conditions>
+          <modifiers>
+            <modifier type="set" value="false" field="hidden"/>
+          </modifiers>
+        </modifierGroup>
       </modifierGroups>
       <modifiers>
         <modifier type="set" value="true" field="hidden">
@@ -15812,13 +15632,13 @@ If two or more barrels set around the tower go off at the same time, roll for 
     <entryLink import="true" name="Marksmen of Miragliano" hidden="true" id="feee-450b-b750-6f10" type="selectionEntry" targetId="8086-f18f-e1b0-4ae5">
       <modifierGroups>
         <modifierGroup type="and">
-        <conditions>
-          <condition type="atLeast" value="1" field="selections" scope="force" childId="6a7d-7d85-8d7e-cbce" shared="true" includeChildSelections="true" childName="Mercenaries and Regiments of Renown"/>
-        </conditions>
-        <modifiers>
-          <modifier type="set" value="false" field="hidden"/>
-        </modifiers>
-      </modifierGroup>
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="6a7d-7d85-8d7e-cbce" shared="true" includeChildSelections="true" childName="Mercenaries and Regiments of Renown"/>
+          </conditions>
+          <modifiers>
+            <modifier type="set" value="false" field="hidden"/>
+          </modifiers>
+        </modifierGroup>
       </modifierGroups>
       <modifiers>
         <modifier type="set" value="true" field="hidden">
@@ -15831,13 +15651,13 @@ If two or more barrels set around the tower go off at the same time, roll for 
     <entryLink import="true" name="Oglah Khan&apos;s Wolfboys" hidden="true" id="ed7b-db41-7b3e-00d1" type="selectionEntry" targetId="52ae-0b6a-da3c-c860">
       <modifierGroups>
         <modifierGroup type="and">
-        <conditions>
-          <condition type="atLeast" value="1" field="selections" scope="force" childId="6a7d-7d85-8d7e-cbce" shared="true" includeChildSelections="true" childName="Mercenaries and Regiments of Renown"/>
-        </conditions>
-        <modifiers>
-          <modifier type="set" value="false" field="hidden"/>
-        </modifiers>
-      </modifierGroup>
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="6a7d-7d85-8d7e-cbce" shared="true" includeChildSelections="true" childName="Mercenaries and Regiments of Renown"/>
+          </conditions>
+          <modifiers>
+            <modifier type="set" value="false" field="hidden"/>
+          </modifiers>
+        </modifierGroup>
       </modifierGroups>
       <modifiers>
         <modifier type="set" value="true" field="hidden">
@@ -15850,13 +15670,13 @@ If two or more barrels set around the tower go off at the same time, roll for 
     <entryLink import="true" name="Pirazzo&apos;s Lost Legion" hidden="true" id="6d70-e555-9e4a-309b" type="selectionEntry" targetId="5351-f58d-361f-7a9d">
       <modifierGroups>
         <modifierGroup type="and">
-        <conditions>
-          <condition type="atLeast" value="1" field="selections" scope="force" childId="6a7d-7d85-8d7e-cbce" shared="true" includeChildSelections="true" childName="Mercenaries and Regiments of Renown"/>
-        </conditions>
-        <modifiers>
-          <modifier type="set" value="false" field="hidden"/>
-        </modifiers>
-      </modifierGroup>
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="6a7d-7d85-8d7e-cbce" shared="true" includeChildSelections="true" childName="Mercenaries and Regiments of Renown"/>
+          </conditions>
+          <modifiers>
+            <modifier type="set" value="false" field="hidden"/>
+          </modifiers>
+        </modifierGroup>
       </modifierGroups>
       <modifiers>
         <modifier type="set" value="true" field="hidden">
@@ -15869,13 +15689,13 @@ If two or more barrels set around the tower go off at the same time, roll for 
     <entryLink import="true" name="Ricco&apos;s Republican Guard" hidden="true" id="3b40-05e3-29b0-973d" type="selectionEntry" targetId="30d3-b878-f633-045a">
       <modifierGroups>
         <modifierGroup type="and">
-        <conditions>
-          <condition type="atLeast" value="1" field="selections" scope="force" childId="6a7d-7d85-8d7e-cbce" shared="true" includeChildSelections="true" childName="Mercenaries and Regiments of Renown"/>
-        </conditions>
-        <modifiers>
-          <modifier type="set" value="false" field="hidden"/>
-        </modifiers>
-      </modifierGroup>
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="6a7d-7d85-8d7e-cbce" shared="true" includeChildSelections="true" childName="Mercenaries and Regiments of Renown"/>
+          </conditions>
+          <modifiers>
+            <modifier type="set" value="false" field="hidden"/>
+          </modifiers>
+        </modifierGroup>
       </modifierGroups>
       <modifiers>
         <modifier type="set" value="true" field="hidden">
@@ -15888,13 +15708,13 @@ If two or more barrels set around the tower go off at the same time, roll for 
     <entryLink import="true" name="Ruglud&apos;s Armoured Orcs" hidden="true" id="8a22-be92-5feb-16e8" type="selectionEntry" targetId="bddc-2940-a680-e5be">
       <modifierGroups>
         <modifierGroup type="and">
-        <conditions>
-          <condition type="atLeast" value="1" field="selections" scope="force" childId="6a7d-7d85-8d7e-cbce" shared="true" includeChildSelections="true" childName="Mercenaries and Regiments of Renown"/>
-        </conditions>
-        <modifiers>
-          <modifier type="set" value="false" field="hidden"/>
-        </modifiers>
-      </modifierGroup>
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="6a7d-7d85-8d7e-cbce" shared="true" includeChildSelections="true" childName="Mercenaries and Regiments of Renown"/>
+          </conditions>
+          <modifiers>
+            <modifier type="set" value="false" field="hidden"/>
+          </modifiers>
+        </modifierGroup>
         <modifierGroup type="and">
           <comment>For Hire</comment>
           <modifiers>
@@ -15907,13 +15727,13 @@ If two or more barrels set around the tower go off at the same time, roll for 
     <entryLink import="true" name="The Alcantani Fellowship" hidden="true" id="ff46-5c7d-0e94-8c8b" type="selectionEntry" targetId="1cbf-33eb-3a1b-5887">
       <modifierGroups>
         <modifierGroup type="and">
-        <conditions>
-          <condition type="atLeast" value="1" field="selections" scope="force" childId="6a7d-7d85-8d7e-cbce" shared="true" includeChildSelections="true" childName="Mercenaries and Regiments of Renown"/>
-        </conditions>
-        <modifiers>
-          <modifier type="set" value="false" field="hidden"/>
-        </modifiers>
-      </modifierGroup>
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="6a7d-7d85-8d7e-cbce" shared="true" includeChildSelections="true" childName="Mercenaries and Regiments of Renown"/>
+          </conditions>
+          <modifiers>
+            <modifier type="set" value="false" field="hidden"/>
+          </modifiers>
+        </modifierGroup>
       </modifierGroups>
       <modifiers>
         <modifier type="set" value="true" field="hidden">
@@ -15926,13 +15746,13 @@ If two or more barrels set around the tower go off at the same time, roll for 
     <entryLink import="true" name="The Cursed Company" hidden="true" id="3157-7c6b-dc8d-22d8" type="selectionEntry" targetId="ea10-c9a1-1ae8-aaaf">
       <modifierGroups>
         <modifierGroup type="and">
-        <conditions>
-          <condition type="atLeast" value="1" field="selections" scope="force" childId="6a7d-7d85-8d7e-cbce" shared="true" includeChildSelections="true" childName="Mercenaries and Regiments of Renown"/>
-        </conditions>
-        <modifiers>
-          <modifier type="set" value="false" field="hidden"/>
-        </modifiers>
-      </modifierGroup>
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="6a7d-7d85-8d7e-cbce" shared="true" includeChildSelections="true" childName="Mercenaries and Regiments of Renown"/>
+          </conditions>
+          <modifiers>
+            <modifier type="set" value="false" field="hidden"/>
+          </modifiers>
+        </modifierGroup>
       </modifierGroups>
       <modifiers>
         <modifier type="set" value="true" field="hidden">
@@ -15945,13 +15765,13 @@ If two or more barrels set around the tower go off at the same time, roll for 
     <entryLink import="true" name="Tichi Huichi&apos;s Raiders" hidden="true" id="e2e0-23d0-439c-17b9" type="selectionEntry" targetId="86b2-59ec-ed5a-cf74">
       <modifierGroups>
         <modifierGroup type="and">
-        <conditions>
-          <condition type="atLeast" value="1" field="selections" scope="force" childId="6a7d-7d85-8d7e-cbce" shared="true" includeChildSelections="true" childName="Mercenaries and Regiments of Renown"/>
-        </conditions>
-        <modifiers>
-          <modifier type="set" value="false" field="hidden"/>
-        </modifiers>
-      </modifierGroup>
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="6a7d-7d85-8d7e-cbce" shared="true" includeChildSelections="true" childName="Mercenaries and Regiments of Renown"/>
+          </conditions>
+          <modifiers>
+            <modifier type="set" value="false" field="hidden"/>
+          </modifiers>
+        </modifierGroup>
       </modifierGroups>
       <modifiers>
         <modifier type="set" value="true" field="hidden">
@@ -15964,13 +15784,13 @@ If two or more barrels set around the tower go off at the same time, roll for 
     <entryLink import="true" name="Vespero&apos;s Vendetta" hidden="true" id="0aa7-db11-29ce-a61f" type="selectionEntry" targetId="a14c-79da-9d49-49b1">
       <modifierGroups>
         <modifierGroup type="and">
-        <conditions>
-          <condition type="atLeast" value="1" field="selections" scope="force" childId="6a7d-7d85-8d7e-cbce" shared="true" includeChildSelections="true" childName="Mercenaries and Regiments of Renown"/>
-        </conditions>
-        <modifiers>
-          <modifier type="set" value="false" field="hidden"/>
-        </modifiers>
-      </modifierGroup>
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="6a7d-7d85-8d7e-cbce" shared="true" includeChildSelections="true" childName="Mercenaries and Regiments of Renown"/>
+          </conditions>
+          <modifiers>
+            <modifier type="set" value="false" field="hidden"/>
+          </modifiers>
+        </modifierGroup>
       </modifierGroups>
       <modifiers>
         <modifier type="set" value="true" field="hidden">
@@ -15983,13 +15803,13 @@ If two or more barrels set around the tower go off at the same time, roll for 
     <entryLink import="true" name="Voland&apos;s Venators" hidden="true" id="6bae-3328-39a8-84be" type="selectionEntry" targetId="41e8-0d1b-81fe-2013">
       <modifierGroups>
         <modifierGroup type="and">
-        <conditions>
-          <condition type="atLeast" value="1" field="selections" scope="force" childId="6a7d-7d85-8d7e-cbce" shared="true" includeChildSelections="true" childName="Mercenaries and Regiments of Renown"/>
-        </conditions>
-        <modifiers>
-          <modifier type="set" value="false" field="hidden"/>
-        </modifiers>
-      </modifierGroup>
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="6a7d-7d85-8d7e-cbce" shared="true" includeChildSelections="true" childName="Mercenaries and Regiments of Renown"/>
+          </conditions>
+          <modifiers>
+            <modifier type="set" value="false" field="hidden"/>
+          </modifiers>
+        </modifierGroup>
       </modifierGroups>
       <modifiers>
         <modifier type="set" value="true" field="hidden">
@@ -16046,121 +15866,121 @@ If two or more barrels set around the tower go off at the same time, roll for 
     <entryLink import="true" name="Ogre Bulls" hidden="true" id="0612-9f28-e986-2bce" type="selectionEntry" targetId="7754-8b3d-df99-d2d5">
       <modifierGroups>
         <modifierGroup type="and">
-        <conditions>
-          <condition type="atLeast" value="1" field="selections" scope="force" childId="6a7d-7d85-8d7e-cbce" shared="true" includeChildSelections="true" childName="Mercenaries and Regiments of Renown"/>
-        </conditions>
-        <modifiers>
-          <modifier type="set" value="false" field="hidden"/>
-        </modifiers>
-      </modifierGroup>
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="6a7d-7d85-8d7e-cbce" shared="true" includeChildSelections="true" childName="Mercenaries and Regiments of Renown"/>
+          </conditions>
+          <modifiers>
+            <modifier type="set" value="false" field="hidden"/>
+          </modifiers>
+        </modifierGroup>
       </modifierGroups>
     </entryLink>
     <entryLink import="true" name="Ironguts" hidden="true" id="5bf4-32e1-81f9-beb6" type="selectionEntry" targetId="3e16-db9e-8507-029a">
       <modifierGroups>
         <modifierGroup type="and">
-        <conditions>
-          <condition type="atLeast" value="1" field="selections" scope="force" childId="6a7d-7d85-8d7e-cbce" shared="true" includeChildSelections="true" childName="Mercenaries and Regiments of Renown"/>
-        </conditions>
-        <modifiers>
-          <modifier type="set" value="false" field="hidden"/>
-        </modifiers>
-      </modifierGroup>
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="6a7d-7d85-8d7e-cbce" shared="true" includeChildSelections="true" childName="Mercenaries and Regiments of Renown"/>
+          </conditions>
+          <modifiers>
+            <modifier type="set" value="false" field="hidden"/>
+          </modifiers>
+        </modifierGroup>
       </modifierGroups>
     </entryLink>
     <entryLink import="true" name="Leadbelchers" hidden="true" id="58e2-9eb3-55be-ff2d" type="selectionEntry" targetId="da30-4b49-acc3-21a7">
       <modifierGroups>
         <modifierGroup type="and">
-        <conditions>
-          <condition type="atLeast" value="1" field="selections" scope="force" childId="6a7d-7d85-8d7e-cbce" shared="true" includeChildSelections="true" childName="Mercenaries and Regiments of Renown"/>
-        </conditions>
-        <modifiers>
-          <modifier type="set" value="false" field="hidden"/>
-        </modifiers>
-      </modifierGroup>
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="6a7d-7d85-8d7e-cbce" shared="true" includeChildSelections="true" childName="Mercenaries and Regiments of Renown"/>
+          </conditions>
+          <modifiers>
+            <modifier type="set" value="false" field="hidden"/>
+          </modifiers>
+        </modifierGroup>
       </modifierGroups>
     </entryLink>
     <entryLink import="true" name="Maneaters" hidden="true" id="4852-2f36-f843-f437" type="selectionEntry" targetId="b360-ce9c-85d7-ff03">
       <modifierGroups>
         <modifierGroup type="and">
-        <conditions>
-          <condition type="atLeast" value="1" field="selections" scope="force" childId="6a7d-7d85-8d7e-cbce" shared="true" includeChildSelections="true" childName="Mercenaries and Regiments of Renown"/>
-        </conditions>
-        <modifiers>
-          <modifier type="set" value="false" field="hidden"/>
-        </modifiers>
-      </modifierGroup>
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="6a7d-7d85-8d7e-cbce" shared="true" includeChildSelections="true" childName="Mercenaries and Regiments of Renown"/>
+          </conditions>
+          <modifiers>
+            <modifier type="set" value="false" field="hidden"/>
+          </modifiers>
+        </modifierGroup>
       </modifierGroups>
     </entryLink>
     <entryLink import="true" name="Rhinox Riders" hidden="true" id="d38d-cf82-1161-dce5" type="selectionEntry" targetId="5e33-e510-ba45-933e">
       <modifierGroups>
         <modifierGroup type="and">
-        <conditions>
-          <condition type="atLeast" value="1" field="selections" scope="force" childId="6a7d-7d85-8d7e-cbce" shared="true" includeChildSelections="true" childName="Mercenaries and Regiments of Renown"/>
-        </conditions>
-        <modifiers>
-          <modifier type="set" value="false" field="hidden"/>
-        </modifiers>
-      </modifierGroup>
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="6a7d-7d85-8d7e-cbce" shared="true" includeChildSelections="true" childName="Mercenaries and Regiments of Renown"/>
+          </conditions>
+          <modifiers>
+            <modifier type="set" value="false" field="hidden"/>
+          </modifiers>
+        </modifierGroup>
       </modifierGroups>
     </entryLink>
     <entryLink import="true" name="Amazon Cold One Outriders" hidden="true" id="d859-2b00-5a01-35e6" type="selectionEntry" targetId="9e4d-c653-35ec-1d09">
       <modifierGroups>
         <modifierGroup type="and">
-        <conditions>
-          <condition type="atLeast" value="1" field="selections" scope="force" childId="6a7d-7d85-8d7e-cbce" shared="true" includeChildSelections="true" childName="Mercenaries and Regiments of Renown"/>
-        </conditions>
-        <modifiers>
-          <modifier type="set" value="false" field="hidden"/>
-        </modifiers>
-      </modifierGroup>
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="6a7d-7d85-8d7e-cbce" shared="true" includeChildSelections="true" childName="Mercenaries and Regiments of Renown"/>
+          </conditions>
+          <modifiers>
+            <modifier type="set" value="false" field="hidden"/>
+          </modifiers>
+        </modifierGroup>
       </modifierGroups>
     </entryLink>
     <entryLink import="true" name="0-1 Amazon Serpent Priestess" hidden="true" id="338f-d678-568d-8d6b" type="selectionEntry" targetId="9ddd-69c8-644d-abc2">
       <modifierGroups>
         <modifierGroup type="and">
-        <conditions>
-          <condition type="atLeast" value="1" field="selections" scope="force" childId="6a7d-7d85-8d7e-cbce" shared="true" includeChildSelections="true" childName="Mercenaries and Regiments of Renown"/>
-        </conditions>
-        <modifiers>
-          <modifier type="set" value="false" field="hidden"/>
-        </modifiers>
-      </modifierGroup>
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="6a7d-7d85-8d7e-cbce" shared="true" includeChildSelections="true" childName="Mercenaries and Regiments of Renown"/>
+          </conditions>
+          <modifiers>
+            <modifier type="set" value="false" field="hidden"/>
+          </modifiers>
+        </modifierGroup>
       </modifierGroups>
     </entryLink>
     <entryLink import="true" name="Amazon Serpent Warriors (Totem Warriors)" hidden="true" id="0c4f-9418-b3a8-97f8" type="selectionEntry" targetId="345f-b2a8-4641-038d">
       <modifierGroups>
         <modifierGroup type="and">
-        <conditions>
-          <condition type="atLeast" value="1" field="selections" scope="force" childId="6a7d-7d85-8d7e-cbce" shared="true" includeChildSelections="true" childName="Mercenaries and Regiments of Renown"/>
-        </conditions>
-        <modifiers>
-          <modifier type="set" value="false" field="hidden"/>
-        </modifiers>
-      </modifierGroup>
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="6a7d-7d85-8d7e-cbce" shared="true" includeChildSelections="true" childName="Mercenaries and Regiments of Renown"/>
+          </conditions>
+          <modifiers>
+            <modifier type="set" value="false" field="hidden"/>
+          </modifiers>
+        </modifierGroup>
       </modifierGroups>
     </entryLink>
     <entryLink import="true" name="Anakonda&apos;s Amazons" hidden="true" id="e77f-4d58-a0ed-4f99" type="selectionEntry" targetId="ebf9-c112-3cb4-1f02">
       <modifierGroups>
         <modifierGroup type="and">
-        <conditions>
-          <condition type="atLeast" value="1" field="selections" scope="force" childId="6a7d-7d85-8d7e-cbce" shared="true" includeChildSelections="true" childName="Mercenaries and Regiments of Renown"/>
-        </conditions>
-        <modifiers>
-          <modifier type="set" value="false" field="hidden"/>
-        </modifiers>
-      </modifierGroup>
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="6a7d-7d85-8d7e-cbce" shared="true" includeChildSelections="true" childName="Mercenaries and Regiments of Renown"/>
+          </conditions>
+          <modifiers>
+            <modifier type="set" value="false" field="hidden"/>
+          </modifiers>
+        </modifierGroup>
       </modifierGroups>
     </entryLink>
     <entryLink import="true" name="Torston Treehaka&apos;s Sea Axes" hidden="true" id="f708-67b6-673e-69ca" type="selectionEntry" targetId="4fbd-f8c0-e2da-80f8">
       <modifierGroups>
         <modifierGroup type="and">
-        <conditions>
-          <condition type="atLeast" value="1" field="selections" scope="force" childId="6a7d-7d85-8d7e-cbce" shared="true" includeChildSelections="true" childName="Mercenaries and Regiments of Renown"/>
-        </conditions>
-        <modifiers>
-          <modifier type="set" value="false" field="hidden"/>
-        </modifiers>
-      </modifierGroup>
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="6a7d-7d85-8d7e-cbce" shared="true" includeChildSelections="true" childName="Mercenaries and Regiments of Renown"/>
+          </conditions>
+          <modifiers>
+            <modifier type="set" value="false" field="hidden"/>
+          </modifiers>
+        </modifierGroup>
         <modifierGroup type="and">
           <conditions>
             <condition type="instanceOf" value="1" field="selections" scope="force" childId="5318-2e71-89f6-5a7c" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="false"/>
@@ -16185,13 +16005,13 @@ If two or more barrels set around the tower go off at the same time, roll for 
       </modifiers>
       <modifierGroups>
         <modifierGroup type="and">
-        <conditions>
-          <condition type="atLeast" value="1" field="selections" scope="force" childId="6a7d-7d85-8d7e-cbce" shared="true" includeChildSelections="true" childName="Mercenaries and Regiments of Renown"/>
-        </conditions>
-        <modifiers>
-          <modifier type="set" value="false" field="hidden"/>
-        </modifiers>
-      </modifierGroup>
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="6a7d-7d85-8d7e-cbce" shared="true" includeChildSelections="true" childName="Mercenaries and Regiments of Renown"/>
+          </conditions>
+          <modifiers>
+            <modifier type="set" value="false" field="hidden"/>
+          </modifiers>
+        </modifierGroup>
         <modifierGroup type="and">
           <comment>Mountain or Troll Country Waaagh!</comment>
           <conditions>
@@ -16208,205 +16028,205 @@ If two or more barrels set around the tower go off at the same time, roll for 
     <entryLink import="true" name="Marco Colombo" hidden="true" id="cc4e-327c-c429-0b03" type="selectionEntry" targetId="f51e-2e40-a1a6-10aa">
       <modifierGroups>
         <modifierGroup type="and">
-        <conditions>
-          <condition type="atLeast" value="1" field="selections" scope="force" childId="6a7d-7d85-8d7e-cbce" shared="true" includeChildSelections="true" childName="Mercenaries and Regiments of Renown"/>
-        </conditions>
-        <modifiers>
-          <modifier type="set" value="false" field="hidden"/>
-        </modifiers>
-      </modifierGroup>
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="6a7d-7d85-8d7e-cbce" shared="true" includeChildSelections="true" childName="Mercenaries and Regiments of Renown"/>
+          </conditions>
+          <modifiers>
+            <modifier type="set" value="false" field="hidden"/>
+          </modifiers>
+        </modifierGroup>
       </modifierGroups>
     </entryLink>
     <entryLink import="true" name="Dark Emissary" hidden="true" id="4f62-7f7b-9300-b3a7" type="selectionEntry" targetId="0184-b923-7df3-ae7b">
       <modifierGroups>
         <modifierGroup type="and">
-        <conditions>
-          <condition type="atLeast" value="1" field="selections" scope="force" childId="6a7d-7d85-8d7e-cbce" shared="true" includeChildSelections="true" childName="Mercenaries and Regiments of Renown"/>
-        </conditions>
-        <modifiers>
-          <modifier type="set" value="false" field="hidden"/>
-        </modifiers>
-      </modifierGroup>
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="6a7d-7d85-8d7e-cbce" shared="true" includeChildSelections="true" childName="Mercenaries and Regiments of Renown"/>
+          </conditions>
+          <modifiers>
+            <modifier type="set" value="false" field="hidden"/>
+          </modifiers>
+        </modifierGroup>
       </modifierGroups>
     </entryLink>
     <entryLink import="true" name="Truthsayer" hidden="true" id="dcc4-5152-f39c-4754" type="selectionEntry" targetId="4e84-1f82-dc21-18cc">
       <modifierGroups>
         <modifierGroup type="and">
-        <conditions>
-          <condition type="atLeast" value="1" field="selections" scope="force" childId="6a7d-7d85-8d7e-cbce" shared="true" includeChildSelections="true" childName="Mercenaries and Regiments of Renown"/>
-        </conditions>
-        <modifiers>
-          <modifier type="set" value="false" field="hidden"/>
-        </modifiers>
-      </modifierGroup>
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="6a7d-7d85-8d7e-cbce" shared="true" includeChildSelections="true" childName="Mercenaries and Regiments of Renown"/>
+          </conditions>
+          <modifiers>
+            <modifier type="set" value="false" field="hidden"/>
+          </modifiers>
+        </modifierGroup>
       </modifierGroups>
     </entryLink>
     <entryLink import="true" name="Fenbeasts" hidden="true" id="3508-46c3-cd22-bba2" type="selectionEntry" targetId="6beb-e2b0-bf8d-ae62">
       <modifierGroups>
         <modifierGroup type="and">
-        <conditions>
-          <condition type="atLeast" value="1" field="selections" scope="force" childId="6a7d-7d85-8d7e-cbce" shared="true" includeChildSelections="true" childName="Mercenaries and Regiments of Renown"/>
-        </conditions>
-        <modifiers>
-          <modifier type="set" value="false" field="hidden"/>
-        </modifiers>
-      </modifierGroup>
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="6a7d-7d85-8d7e-cbce" shared="true" includeChildSelections="true" childName="Mercenaries and Regiments of Renown"/>
+          </conditions>
+          <modifiers>
+            <modifier type="set" value="false" field="hidden"/>
+          </modifiers>
+        </modifierGroup>
       </modifierGroups>
     </entryLink>
     <entryLink import="true" name="Emperor Fire Dragon" hidden="true" id="3d63-02cb-795f-d2a1" type="selectionEntry" targetId="d7e3-ae46-6606-7806">
       <modifierGroups>
         <modifierGroup type="and">
-        <conditions>
-          <condition type="atLeast" value="1" field="selections" scope="force" childId="6a7d-7d85-8d7e-cbce" shared="true" includeChildSelections="true" childName="Mercenaries and Regiments of Renown"/>
-        </conditions>
-        <modifiers>
-          <modifier type="set" value="false" field="hidden"/>
-        </modifiers>
-      </modifierGroup>
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="6a7d-7d85-8d7e-cbce" shared="true" includeChildSelections="true" childName="Mercenaries and Regiments of Renown"/>
+          </conditions>
+          <modifiers>
+            <modifier type="set" value="false" field="hidden"/>
+          </modifiers>
+        </modifierGroup>
       </modifierGroups>
     </entryLink>
     <entryLink import="true" name="Toxote&apos;s Hellmounts" hidden="true" id="7df6-a1bb-e19b-c63d" type="selectionEntry" targetId="1a52-2060-f39b-38ee">
       <modifierGroups>
         <modifierGroup type="and">
-        <conditions>
-          <condition type="atLeast" value="1" field="selections" scope="force" childId="6a7d-7d85-8d7e-cbce" shared="true" includeChildSelections="true" childName="Mercenaries and Regiments of Renown"/>
-        </conditions>
-        <modifiers>
-          <modifier type="set" value="false" field="hidden"/>
-        </modifiers>
-      </modifierGroup>
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="6a7d-7d85-8d7e-cbce" shared="true" includeChildSelections="true" childName="Mercenaries and Regiments of Renown"/>
+          </conditions>
+          <modifiers>
+            <modifier type="set" value="false" field="hidden"/>
+          </modifiers>
+        </modifierGroup>
       </modifierGroups>
     </entryLink>
     <entryLink import="true" name="Manbiters" hidden="true" id="e3c2-1778-d3d5-edd1" type="selectionEntry" targetId="0efb-7f63-7932-0655">
       <modifierGroups>
         <modifierGroup type="and">
-        <conditions>
-          <condition type="atLeast" value="1" field="selections" scope="force" childId="6a7d-7d85-8d7e-cbce" shared="true" includeChildSelections="true" childName="Mercenaries and Regiments of Renown"/>
-        </conditions>
-        <modifiers>
-          <modifier type="set" value="false" field="hidden"/>
-        </modifiers>
-      </modifierGroup>
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="6a7d-7d85-8d7e-cbce" shared="true" includeChildSelections="true" childName="Mercenaries and Regiments of Renown"/>
+          </conditions>
+          <modifiers>
+            <modifier type="set" value="false" field="hidden"/>
+          </modifiers>
+        </modifierGroup>
       </modifierGroups>
     </entryLink>
     <entryLink import="true" name="Pikemen" hidden="true" id="83dd-e495-0501-f785" type="selectionEntry" targetId="f7d8-66b4-21ee-00dd">
       <modifierGroups>
         <modifierGroup type="and">
-        <conditions>
-          <condition type="atLeast" value="1" field="selections" scope="force" childId="6a7d-7d85-8d7e-cbce" shared="true" includeChildSelections="true" childName="Mercenaries and Regiments of Renown"/>
-        </conditions>
-        <modifiers>
-          <modifier type="set" value="false" field="hidden"/>
-        </modifiers>
-      </modifierGroup>
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="6a7d-7d85-8d7e-cbce" shared="true" includeChildSelections="true" childName="Mercenaries and Regiments of Renown"/>
+          </conditions>
+          <modifiers>
+            <modifier type="set" value="false" field="hidden"/>
+          </modifiers>
+        </modifierGroup>
       </modifierGroups>
     </entryLink>
     <entryLink import="true" name="Cannon" hidden="true" id="cbc8-5275-9ffd-3eb5" type="selectionEntry" targetId="1436-b224-dc06-d9fd">
       <modifierGroups>
         <modifierGroup type="and">
-        <conditions>
-          <condition type="atLeast" value="1" field="selections" scope="force" childId="6a7d-7d85-8d7e-cbce" shared="true" includeChildSelections="true" childName="Mercenaries and Regiments of Renown"/>
-        </conditions>
-        <modifiers>
-          <modifier type="set" value="false" field="hidden"/>
-        </modifiers>
-      </modifierGroup>
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="6a7d-7d85-8d7e-cbce" shared="true" includeChildSelections="true" childName="Mercenaries and Regiments of Renown"/>
+          </conditions>
+          <modifiers>
+            <modifier type="set" value="false" field="hidden"/>
+          </modifiers>
+        </modifierGroup>
       </modifierGroups>
     </entryLink>
     <entryLink import="true" name="Crossbowmen" hidden="true" id="7bf1-3620-f82a-13a8" type="selectionEntry" targetId="7feb-50f5-27a8-069a">
       <modifierGroups>
         <modifierGroup type="and">
-        <conditions>
-          <condition type="atLeast" value="1" field="selections" scope="force" childId="6a7d-7d85-8d7e-cbce" shared="true" includeChildSelections="true" childName="Mercenaries and Regiments of Renown"/>
-        </conditions>
-        <modifiers>
-          <modifier type="set" value="false" field="hidden"/>
-        </modifiers>
-      </modifierGroup>
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="6a7d-7d85-8d7e-cbce" shared="true" includeChildSelections="true" childName="Mercenaries and Regiments of Renown"/>
+          </conditions>
+          <modifiers>
+            <modifier type="set" value="false" field="hidden"/>
+          </modifiers>
+        </modifierGroup>
       </modifierGroups>
     </entryLink>
     <entryLink import="true" name="Duellists" hidden="true" id="609b-dc56-77e1-15a2" type="selectionEntry" targetId="0756-635c-cab8-292d">
       <modifierGroups>
         <modifierGroup type="and">
-        <conditions>
-          <condition type="atLeast" value="1" field="selections" scope="force" childId="6a7d-7d85-8d7e-cbce" shared="true" includeChildSelections="true" childName="Mercenaries and Regiments of Renown"/>
-        </conditions>
-        <modifiers>
-          <modifier type="set" value="false" field="hidden"/>
-        </modifiers>
-      </modifierGroup>
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="6a7d-7d85-8d7e-cbce" shared="true" includeChildSelections="true" childName="Mercenaries and Regiments of Renown"/>
+          </conditions>
+          <modifiers>
+            <modifier type="set" value="false" field="hidden"/>
+          </modifiers>
+        </modifierGroup>
       </modifierGroups>
     </entryLink>
     <entryLink import="true" name="Halfling hot pot" hidden="true" id="d746-7651-2a15-b98d" type="selectionEntry" targetId="b5ed-dd0e-323d-407a">
       <modifierGroups>
         <modifierGroup type="and">
-        <conditions>
-          <condition type="atLeast" value="1" field="selections" scope="force" childId="6a7d-7d85-8d7e-cbce" shared="true" includeChildSelections="true" childName="Mercenaries and Regiments of Renown"/>
-        </conditions>
-        <modifiers>
-          <modifier type="set" value="false" field="hidden"/>
-        </modifiers>
-      </modifierGroup>
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="6a7d-7d85-8d7e-cbce" shared="true" includeChildSelections="true" childName="Mercenaries and Regiments of Renown"/>
+          </conditions>
+          <modifiers>
+            <modifier type="set" value="false" field="hidden"/>
+          </modifiers>
+        </modifierGroup>
       </modifierGroups>
     </entryLink>
     <entryLink import="true" name="0-1 Halflings" hidden="true" id="49e0-4e31-8834-0a3a" type="selectionEntry" targetId="ac65-e5ec-fe6c-edfd">
       <modifierGroups>
         <modifierGroup type="and">
-        <conditions>
-          <condition type="atLeast" value="1" field="selections" scope="force" childId="6a7d-7d85-8d7e-cbce" shared="true" includeChildSelections="true" childName="Mercenaries and Regiments of Renown"/>
-        </conditions>
-        <modifiers>
-          <modifier type="set" value="false" field="hidden"/>
-        </modifiers>
-      </modifierGroup>
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="6a7d-7d85-8d7e-cbce" shared="true" includeChildSelections="true" childName="Mercenaries and Regiments of Renown"/>
+          </conditions>
+          <modifiers>
+            <modifier type="set" value="false" field="hidden"/>
+          </modifiers>
+        </modifierGroup>
       </modifierGroups>
     </entryLink>
     <entryLink import="true" name="Heavy Cavalry" hidden="true" id="ff40-df2f-b2d2-2afb" type="selectionEntry" targetId="18a2-7e02-a130-068f">
       <modifierGroups>
         <modifierGroup type="and">
-        <conditions>
-          <condition type="atLeast" value="1" field="selections" scope="force" childId="6a7d-7d85-8d7e-cbce" shared="true" includeChildSelections="true" childName="Mercenaries and Regiments of Renown"/>
-        </conditions>
-        <modifiers>
-          <modifier type="set" value="false" field="hidden"/>
-        </modifiers>
-      </modifierGroup>
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="6a7d-7d85-8d7e-cbce" shared="true" includeChildSelections="true" childName="Mercenaries and Regiments of Renown"/>
+          </conditions>
+          <modifiers>
+            <modifier type="set" value="false" field="hidden"/>
+          </modifiers>
+        </modifierGroup>
       </modifierGroups>
     </entryLink>
     <entryLink import="true" name="Light Cavalry" hidden="true" id="9cab-06f2-c41a-81f8" type="selectionEntry" targetId="d857-645b-a868-ae1f">
       <modifierGroups>
         <modifierGroup type="and">
-        <conditions>
-          <condition type="atLeast" value="1" field="selections" scope="force" childId="6a7d-7d85-8d7e-cbce" shared="true" includeChildSelections="true" childName="Mercenaries and Regiments of Renown"/>
-        </conditions>
-        <modifiers>
-          <modifier type="set" value="false" field="hidden"/>
-        </modifiers>
-      </modifierGroup>
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="6a7d-7d85-8d7e-cbce" shared="true" includeChildSelections="true" childName="Mercenaries and Regiments of Renown"/>
+          </conditions>
+          <modifiers>
+            <modifier type="set" value="false" field="hidden"/>
+          </modifiers>
+        </modifierGroup>
       </modifierGroups>
     </entryLink>
     <entryLink import="true" name="Norse Marauders" hidden="true" id="ae47-7df8-2660-8e2e" type="selectionEntry" targetId="0ea7-8e5b-92a7-fdd4">
       <modifierGroups>
         <modifierGroup type="and">
-        <conditions>
-          <condition type="atLeast" value="1" field="selections" scope="force" childId="6a7d-7d85-8d7e-cbce" shared="true" includeChildSelections="true" childName="Mercenaries and Regiments of Renown"/>
-        </conditions>
-        <modifiers>
-          <modifier type="set" value="false" field="hidden"/>
-        </modifiers>
-      </modifierGroup>
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="6a7d-7d85-8d7e-cbce" shared="true" includeChildSelections="true" childName="Mercenaries and Regiments of Renown"/>
+          </conditions>
+          <modifiers>
+            <modifier type="set" value="false" field="hidden"/>
+          </modifiers>
+        </modifierGroup>
       </modifierGroups>
     </entryLink>
     <entryLink import="true" name="Ogres" hidden="true" id="0953-57d2-91ca-74ff" type="selectionEntry" targetId="7db1-21db-c287-f50d">
       <modifierGroups>
         <modifierGroup type="and">
-        <conditions>
-          <condition type="atLeast" value="1" field="selections" scope="force" childId="6a7d-7d85-8d7e-cbce" shared="true" includeChildSelections="true" childName="Mercenaries and Regiments of Renown"/>
-        </conditions>
-        <modifiers>
-          <modifier type="set" value="false" field="hidden"/>
-        </modifiers>
-      </modifierGroup>
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="6a7d-7d85-8d7e-cbce" shared="true" includeChildSelections="true" childName="Mercenaries and Regiments of Renown"/>
+          </conditions>
+          <modifiers>
+            <modifier type="set" value="false" field="hidden"/>
+          </modifiers>
+        </modifierGroup>
       </modifierGroups>
     </entryLink>
     <entryLink import="true" name="Campaign/Scenario rules" hidden="false" id="26d5-3455-0c79-b1e9" type="selectionEntry" targetId="4b25-4c70-afd8-5729">
@@ -16418,13 +16238,13 @@ If two or more barrels set around the tower go off at the same time, roll for 
     <entryLink import="true" name="Ice Trolls" hidden="true" id="3608-32ad-e346-f4f1" type="selectionEntry" targetId="b17c-d951-a530-4a17">
       <modifierGroups>
         <modifierGroup type="and">
-        <conditions>
-          <condition type="atLeast" value="1" field="selections" scope="force" childId="6a7d-7d85-8d7e-cbce" shared="true" includeChildSelections="true" childName="Mercenaries and Regiments of Renown"/>
-        </conditions>
-        <modifiers>
-          <modifier type="set" value="false" field="hidden"/>
-        </modifiers>
-      </modifierGroup>
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="6a7d-7d85-8d7e-cbce" shared="true" includeChildSelections="true" childName="Mercenaries and Regiments of Renown"/>
+          </conditions>
+          <modifiers>
+            <modifier type="set" value="false" field="hidden"/>
+          </modifiers>
+        </modifierGroup>
       </modifierGroups>
     </entryLink>
   </entryLinks>
